@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+
+# Keep local inputs and reports out of ordinary commits.
+*.csv
+*.tsv
+*.xlsx
+*.json
+!source_a.csv
+!source_b.csv
